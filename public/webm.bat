@@ -1,0 +1,1 @@
+for %%i in (*.mp4) do ffmpeg -i "%%i" -c:v libvpx-vp9 -b:v 1M -maxrate 1.5M -bufsize 2M -cpu-used 4 -threads 8 "%%~ni.webm"
